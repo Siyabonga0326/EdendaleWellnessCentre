@@ -1,0 +1,78 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+@* 
+<!-- Login Modal -->
+<div class="modal fade" id="loginModal" tabindex="-1" role="dialog" aria-labelledby="loginModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="loginModalLabel">Sign In</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <!-- Include Login Partial Here -->
+                <partial name="_LoginPartial" />
+            </div>
+        </div>
+    </div>
+</div>
+*@
+<main>
+    <!--? slider Area Start-->
+    <div class="slider-area position-relative">
+        <div class="slider-active">
+            <!-- Single Slider -->
+            <div class="single-slider slider-height d-flex align-items-center">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-xl-7 col-lg-9 col-md-8 col-sm-9">
+                            <div class="hero__caption">
+                                <span>Committed to your health</span>
+                                <h1 class="cd-headline letters scale">
+                                    We care about your
+                                    <strong class="cd-words-wrapper">
+                                        <b class="is-visible">health</b>
+                                        <b>Well-being</b>
+                                        <b>Awareness</b>
+                                    </strong>
+                                </h1>
+                                <p data-animation="fadeInLeft" data-delay="0.1s">Ikhaya lempilo, we believe in a holistic approach to health and well-being. Our centre is dedicated to providing the best services at an affordable price.</p>
+                                <a href="@Url.Action("Create", "Bookings")" class="btn hero-btn">
+                                    Apppointments <i class="ti-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+ 
+            <!-- Additional Slider -->
+            <div class="single-slider slider-height d-flex align-items-center">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-xl-7 col-lg-9 col-md-8 col-sm-9">
+                            <div class="hero__caption">
+                                <span>Committed to your well-being</span>
+                                <h1 class="cd-headline letters scale">
+                                    We care about your
+                                    <strong class="cd-words-wrapper">
+                                        <b class="is-visible">health</b>
+                                        <b>Well-being</b>
+                                        <b>Awareness</b>
+                                    </strong>
+                                </h1>
+                                <p data-animation="fadeInLeft" data-delay="0.1s">Ikhaya lempilo, we believe in a holistic approach to health and well-being. Our centre is dedicated to providing the best services at an affordable price.</p>
+                                <a href="@Url.Action("Create", "Bookings")" class="btn hero-btn">
+                                    Apppointments <i class="ti-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>

@@ -1,0 +1,110 @@
+﻿@model Ikhaya_Lempilo.Models.Booking
+
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<div class="contact-form-main">
+    <div class="container">
+        <div class="row justify-content-end">
+            <div class="col-xl-7 col-lg-7">
+                <div class="form-wrapper">
+                    <div class="form-tittle">
+                        <div class="row">
+                            <div class="col-xl-12">
+                                <div class="section-tittle section-tittle2">
+                                    <span>Appointment Apply Form</span>
+                                    <h2>Appointment Form</h2>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Form for Appointment -->
+                    <form id="contact-form" asp-action="Edit" method="post">
+                        <div class="row">
+                            <div class="col-lg-6 col-md-6 mb-3">
+                                <input asp-for="FirstName" type="text" class="form-control" placeholder="Name" required />
+                            </div>
+                            <div class="col-lg-6 col-md-6 mb-3">
+                                <input asp-for="PhoneNumber" type="text" class="form-control" placeholder="Phone" required />
+                            </div>
+                            <div class="col-lg-6 col-md-6 mb-3">
+                                <input asp-for="StartTime" type="time" class="form-control" id="timePicker" placeholder="Time" required />
+                            </div>
+                            <div class="col-lg-6 col-md-6 mb-3">
+                                <input asp-for="DateOfBirth" type="date" class="form-control" id="datePicker" placeholder="Date" required />
+                            </div>
+                            <div class="col-lg-6 col-md-6 mb-3">
+                                <select asp-for="Reason" class="form-control" required>
+                                    <option value="Audiology">Audiology</option>
+                                    <option value="Psychology">Psychology</option>
+                                    <option value="Dietician">Dietician</option>
+                                    <option value="Physiotherapy">Physiotherapy</option>
+                                    <option value="Occupational Health Services">Occupational Health Services</option>
+                                    <option value="Wound Care">Wound Care</option>
+                                </select>
+                            </div>
+                            <div class="col-lg-6 col-md-6 mb-3">
+                                <input asp-for="Email" type="email" class="form-control" placeholder="Email" required />
+                            </div>
+                            <div class="col-lg-12 mb-3">
+                                <textarea asp-for="Message" class="form-control" placeholder="Message" required></textarea>
+                            </div>
+                            <div class="col-lg-12">
+                                <button type="submit" class="btn btn-primary">Submit Now <i class="ti-arrow-right"></i></button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Validation Scripts -->
+@section Scripts {
+    <script>
+        // Display error messages as alerts (using model state errors)
+        document.addEventListener("DOMContentLoaded", function () {
+            const errorMessages = @Html.Raw(Json.Serialize(ViewData.ModelState.Values
+            .SelectMany(state => state.Errors)
+            .Select(error => error.ErrorMessage)
+            .ToList()));
+
+            if (errorMessages && errorMessages.length > 0) {
+                errorMessages.forEach(function (error) {
+                    alert(error);
+                });
+            }
+        });
+
+        // Date and time validations
+        const datePicker = document.getElementById("datePicker");
+        const today = new Date().toISOString().split("T")[0];
+        datePicker.min = today;
+
+        datePicker.addEventListener("input", function () {
+            const selectedDate = new Date(this.value);
+            if (selectedDate.getDay() === 0) {
+                alert("Sundays are not available for appointments.");
+                this.value = "";
+            } else {
+                const day = selectedDate.getDay();
+                const timePicker = document.getElementById("timePicker");
+
+                if (day >= 1 && day <= 5) { // Monday to Friday
+                    timePicker.min = "08:00";
+                    timePicker.max = "16:00";
+                } else if (day === 6) { // Saturday
+                    timePicker.min = "08:00";
+                    timePicker.max = "12:00";
+                }
+            }
+        });
+    </script>
+
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

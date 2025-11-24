@@ -1,0 +1,1175 @@
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\appsettings.json
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Ikhaya Lempilo.staticwebassets.runtime.json
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Ikhaya Lempilo.exe
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Ikhaya Lempilo.deps.json
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Ikhaya Lempilo.runtimeconfig.json
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Ikhaya Lempilo.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Ikhaya Lempilo.pdb
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Humanizer.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.UI.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Build.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Data.Sqlite.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Embedded.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.Common.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.Configuration.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.Frameworks.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.LibraryModel.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.Packaging.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.ProjectModel.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.Protocol.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.Versioning.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\SQLitePCLRaw.core.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\af\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\ar\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\az\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\bg\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\cs\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\da\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\de\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\el\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\es\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\fa\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\fr\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\he\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\hr\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\hu\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\hy\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\id\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\is\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\it\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\ja\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\ku\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\lv\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\mt\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\nb\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\nl\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\pl\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\pt\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\ro\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\ru\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\sk\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\sl\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\sr\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\sv\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\tr\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\uk\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\vi\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win\lib\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\browser-wasm\nativeassets\net8.0\e_sqlite3.a
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Drawing.Common.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Windows.Extensions.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.csproj.AssemblyReference.cache
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.AssemblyInfoInputs.cache
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.AssemblyInfo.cs
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.csproj.CoreCompileInputs.cache
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.RazorAssemblyInfo.cache
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.RazorAssemblyInfo.cs
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\obj\Debug\net8.0\staticwebassets\msbuild.Ikhaya Lempilo.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\obj\Debug\net8.0\staticwebassets\msbuild.build.Ikhaya Lempilo.props
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Ikhaya Lempilo.props
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Ikhaya Lempilo.props
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\obj\Debug\net8.0\scopedcss\bundle\Ikhaya Lempilo.styles.css
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\obj\Debug\net8.0\scopedcss\projectbundle\Ikhaya Lempilo.bundle.scp.css
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya L.FF0F016A.Up2Date
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\obj\Debug\net8.0\refint\Ikhaya Lempilo.dll
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.pdb
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.genruntimeconfig.cache
+C:\Users\andil\Downloads\Projects\Ikhaya Lempilo\obj\Debug\net8.0\ref\Ikhaya Lempilo.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\appsettings.json
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Ikhaya Lempilo.staticwebassets.runtime.json
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Ikhaya Lempilo.exe
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Ikhaya Lempilo.deps.json
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Ikhaya Lempilo.runtimeconfig.json
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Ikhaya Lempilo.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Ikhaya Lempilo.pdb
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Humanizer.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.UI.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Build.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Data.Sqlite.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Embedded.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.Common.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.Configuration.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.Frameworks.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.LibraryModel.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.Packaging.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.ProjectModel.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.Protocol.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.Versioning.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\SQLitePCLRaw.core.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\af\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ar\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\az\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\bg\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\cs\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\da\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\de\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\el\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\es\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fa\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fr\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\he\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\hr\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\hu\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\hy\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\id\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\is\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\it\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ja\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ku\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\lv\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\mt\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\nb\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\nl\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pl\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pt\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ro\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ru\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\sk\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\sl\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\sr\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\sv\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\tr\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\uk\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\vi\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win\lib\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\browser-wasm\nativeassets\net8.0\e_sqlite3.a
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Drawing.Common.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Windows.Extensions.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.csproj.AssemblyReference.cache
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.AssemblyInfoInputs.cache
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.AssemblyInfo.cs
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.RazorAssemblyInfo.cache
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.RazorAssemblyInfo.cs
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\staticwebassets\msbuild.Ikhaya Lempilo.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\staticwebassets\msbuild.build.Ikhaya Lempilo.props
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Ikhaya Lempilo.props
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Ikhaya Lempilo.props
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\scopedcss\bundle\Ikhaya Lempilo.styles.css
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\scopedcss\projectbundle\Ikhaya Lempilo.bundle.scp.css
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya L.FF0F016A.Up2Date
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\refint\Ikhaya Lempilo.dll
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.pdb
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.genruntimeconfig.cache
+C:\Users\user\Downloads\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\ref\Ikhaya Lempilo.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\appsettings.json
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Ikhaya Lempilo.staticwebassets.runtime.json
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Ikhaya Lempilo.staticwebassets.endpoints.json
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Ikhaya Lempilo.exe
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Ikhaya Lempilo.deps.json
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Ikhaya Lempilo.runtimeconfig.json
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Ikhaya Lempilo.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Ikhaya Lempilo.pdb
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Humanizer.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.UI.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Build.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Data.Sqlite.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Embedded.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.Common.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.Configuration.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.Frameworks.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.LibraryModel.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.Packaging.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.ProjectModel.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.Protocol.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.Versioning.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\SQLitePCLRaw.core.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\af\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ar\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\az\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\bg\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\cs\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\da\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\de\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\el\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\es\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fa\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fr\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\he\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\hr\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\hu\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\hy\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\id\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\is\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\it\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ja\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ku\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\lv\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\mt\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\nb\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\nl\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pl\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pt\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ro\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ru\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\sk\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\sl\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\sr\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\sv\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\tr\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\uk\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\vi\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win\lib\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\browser-wasm\nativeassets\net8.0\e_sqlite3.a
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Drawing.Common.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Windows.Extensions.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.csproj.AssemblyReference.cache
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.AssemblyInfoInputs.cache
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.AssemblyInfo.cs
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.csproj.CoreCompileInputs.cache
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.RazorAssemblyInfo.cache
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.RazorAssemblyInfo.cs
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\scopedcss\bundle\Ikhaya Lempilo.styles.css
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\scopedcss\projectbundle\Ikhaya Lempilo.bundle.scp.css
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\staticwebassets\msbuild.Ikhaya Lempilo.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\staticwebassets\msbuild.Ikhaya Lempilo.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\staticwebassets\msbuild.build.Ikhaya Lempilo.props
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Ikhaya Lempilo.props
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Ikhaya Lempilo.props
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya L.FF0F016A.Up2Date
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\refint\Ikhaya Lempilo.dll
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.pdb
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.genruntimeconfig.cache
+C:\Users\svmhl\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\ref\Ikhaya Lempilo.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\refint\Ikhaya Lempilo.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.pdb
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\appsettings.json
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Ikhaya Lempilo.staticwebassets.runtime.json
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Ikhaya Lempilo.staticwebassets.endpoints.json
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Ikhaya Lempilo.exe
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Ikhaya Lempilo.deps.json
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Ikhaya Lempilo.runtimeconfig.json
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Ikhaya Lempilo.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Ikhaya Lempilo.pdb
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Humanizer.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.UI.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Build.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Data.Sqlite.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Embedded.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.Common.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.Configuration.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.Frameworks.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.LibraryModel.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.Packaging.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.ProjectModel.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.Protocol.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\NuGet.Versioning.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\SQLitePCLRaw.core.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\af\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ar\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\az\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\bg\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\cs\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\da\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\de\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\el\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\es\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fa\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fr\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\he\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\hr\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\hu\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\hy\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\id\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\is\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\it\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ja\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ku\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\lv\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\mt\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\nb\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\nl\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pl\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pt\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ro\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ru\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\sk\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\sl\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\sr\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\sv\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\tr\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\uk\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\vi\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win\lib\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\browser-wasm\nativeassets\net8.0\e_sqlite3.a
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Drawing.Common.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Windows.Extensions.dll
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.csproj.AssemblyReference.cache
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.AssemblyInfoInputs.cache
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.AssemblyInfo.cs
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.csproj.CoreCompileInputs.cache
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.RazorAssemblyInfo.cache
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.RazorAssemblyInfo.cs
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\scopedcss\bundle\Ikhaya Lempilo.styles.css
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\scopedcss\projectbundle\Ikhaya Lempilo.bundle.scp.css
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya L.FF0F016A.Up2Date
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\Ikhaya Lempilo.genruntimeconfig.cache
+C:\Users\Phiwa\Downloads\Ikhaya Lempilo 1\Ikhaya Lempilo 1\Ikhaya Lempilo\Ikhaya Lempilo\obj\Debug\net8.0\ref\Ikhaya Lempilo.dll

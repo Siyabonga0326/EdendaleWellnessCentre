@@ -1,0 +1,60 @@
+﻿@page
+@model RegisterConfirmationModel
+@{
+    ViewData["Title"] = "Register confirmation";
+}
+<br />
+<br />
+<br />
+<br />
+<br />
+<h1>@ViewData["Title"]</h1>
+@{
+    if (@Model.DisplayConfirmAccountLink)
+    {
+<p>
+      <a id="confirm-link" href="@Model.EmailConfirmationUrl">Click here to confirm your account</a>
+</p>
+    }
+    else
+    {
+<p>
+        Please check your email to confirm your account.
+</p>
+    }
+}
+<br />
+<br />
+<br />
+<br />
+<br />
+<style>
+    /* Font and styling for the entire form */
+    body, .form-label, .form-control {
+        font-family: 'Open Sans', sans-serif;
+    }
+
+    /* Style for form headings */
+    h1, h2, h3 {
+        font-family: 'Source Code Pro', monospace;
+        font-weight: 700;
+    }
+
+    /* Style for links in the login form */
+    a {
+        color: #007bff; /* Dark blue for contrast */
+        font-weight: bold;
+        font-family: 'Source Code Pro', monospace;
+    }
+
+    a:hover {
+        color: #0056b3; /* Slightly darker on hover */
+        text-decoration: underline;
+    }
+
+    /* Style for login buttons */
+    #login-submit, button.btn-primary {
+        font-family: 'Source Code Pro', monospace;
+        font-weight: 900;
+    }
+</style>

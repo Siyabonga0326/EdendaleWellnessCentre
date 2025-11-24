@@ -1,0 +1,106 @@
+﻿@model Ikhaya_Lempilo.Models.Booking
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1>Details</h1>
+
+<div>
+    <h4>Booking</h4>
+    <hr />
+    <dl class="row">
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.FirstName)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.FirstName)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.PhoneNumber)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.PhoneNumber)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.Reason)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.Reason)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.Message)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.Message)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.StartTime)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.StartTime)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.DateOfBirth)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.DateOfBirth)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.Email)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.Email)
+        </dd>
+    </dl>
+</div>
+<div>
+    <a asp-action="Edit" asp-route-id="@Model?.Id">Edit</a> |
+    <a asp-action="Index">Back to List</a>
+</div>
+
+<style>
+    /* Font and styling for the entire form */
+    body, .form-label, .form-control {
+        font-family: 'Open Sans', sans-serif;
+    }
+
+    /* Style for form headings */
+    h1, h2, h3 {
+        font-family: 'Source Code Pro', monospace;
+        font-weight: 700;
+    }
+
+    /* Link styles for better visibility */
+    a {
+        color: #007bff; /* Dark blue for contrast */
+        font-weight: bold;
+        font-family: 'Source Code Pro', monospace;
+    }
+
+        a:hover {
+            color: #0056b3; /* Slightly darker on hover */
+            text-decoration: underline;
+        }
+
+    /* Table adjustments for responsiveness */
+    .table-responsive {
+        overflow-x: auto;
+    }
+
+    .table td, .table th {
+        font-size: 0.9em;
+    }
+
+    /* Buttons within table actions for better spacing on smaller screens */
+    .btn-link {
+        font-weight: 700;
+        color: #0056b3;
+        padding: 0;
+    }
+
+        .btn-link:hover {
+            color: #003d80;
+            text-decoration: underline;
+        }
+</style>

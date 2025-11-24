@@ -1,0 +1,38 @@
+﻿@page
+@model ConfirmEmailModel
+@{
+    ViewData["Title"] = "Confirm email";
+}
+
+<h1>@ViewData["Title"]</h1>
+<partial name="_StatusMessage" model="Model.StatusMessage" />
+<style>
+    /* Font and styling for the entire form */
+    body, .form-label, .form-control {
+        font-family: 'Open Sans', sans-serif;
+    }
+
+    /* Style for form headings */
+    h1, h2, h3 {
+        font-family: 'Source Code Pro', monospace;
+        font-weight: 700;
+    }
+
+    /* Style for links in the login form */
+    a {
+        color: #007bff; /* Dark blue for contrast */
+        font-weight: bold;
+        font-family: 'Source Code Pro', monospace;
+    }
+
+    a:hover {
+        color: #0056b3; /* Slightly darker on hover */
+        text-decoration: underline;
+    }
+
+    /* Style for login buttons */
+    #login-submit, button.btn-primary {
+        font-family: 'Source Code Pro', monospace;
+        font-weight: 900;
+    }
+</style>

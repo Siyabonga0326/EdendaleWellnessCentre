@@ -1,0 +1,101 @@
+﻿@model IEnumerable<Ikhaya_Lempilo.Models.Booking>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1 class="text-primary text-center my-4">Appointments</h1>
+
+<p class="text-center">
+    <a class="btn btn-primary" asp-action="Create">Create New</a>
+</p>
+
+<div class="container">
+    <div class="table-responsive">
+        <table class="table table-striped" style="background-color: #f9f9f9; border-radius: 8px;">
+            <thead class="thead-dark" style="background-color: #005f8d; color: white;">
+                <tr>
+                    <th>@Html.DisplayNameFor(model => model.FirstName)</th>
+                    <th>@Html.DisplayNameFor(model => model.PhoneNumber)</th>
+                    <th>@Html.DisplayNameFor(model => model.Reason)</th>
+                    <th>@Html.DisplayNameFor(model => model.Message)</th>
+                    <th>@Html.DisplayNameFor(model => model.StartTime)</th>
+                    <th>Date</th>
+                    <th>@Html.DisplayNameFor(model => model.Email)</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@Html.DisplayFor(modelItem => item.FirstName)</td>
+                        <td>@Html.DisplayFor(modelItem => item.PhoneNumber)</td>
+                        <td>@Html.DisplayFor(modelItem => item.Reason)</td>
+                        <td>@Html.DisplayFor(modelItem => item.Message)</td>
+                        <td>@Html.DisplayFor(modelItem => item.StartTime)</td>
+                        <td>@Html.DisplayFor(modelItem => item.DateOfBirth)</td>
+                        <td>@Html.DisplayFor(modelItem => item.Email)</td>
+                        <td>
+                            <a class="btn btn-link p-0" asp-action="Edit" asp-route-id="@item.Id">Edit</a> |
+                            <a class="btn btn-link p-0" asp-action="Details" asp-route-id="@item.Id">Details</a> |
+                            <a class="btn btn-link p-0" asp-action="Delete" asp-route-id="@item.Id">Delete</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
+
+<style>
+    /* Font and styling for the entire form */
+    body, .form-label, .form-control {
+        font-family: 'Open Sans', sans-serif;
+    }
+
+    /* Style for form headings */
+    h1, h2, h3 {
+        font-family: 'Source Code Pro', monospace;
+        font-weight: 700;
+    }
+
+    /* Link styles for better visibility */
+    a {
+        color: #007bff; /* Dark blue for contrast */
+        font-weight: bold;
+        font-family: 'Source Code Pro', monospace;
+    }
+
+        a:hover {
+            color: #0056b3; /* Slightly darker on hover */
+            text-decoration: underline;
+        }
+
+    /* Table adjustments for responsiveness */
+    .table-responsive {
+        overflow-x: auto;
+    }
+
+    .table td, .table th {
+        font-size: 0.9em;
+    }
+
+    /* Buttons within table actions for better spacing on smaller screens */
+    .btn-link {
+        font-weight: 700;
+        color: #0056b3;
+        padding: 0;
+    }
+
+        .btn-link:hover {
+            color: #003d80;
+            text-decoration: underline;
+        }
+</style>

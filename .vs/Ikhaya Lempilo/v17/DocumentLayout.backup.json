@@ -1,0 +1,582 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\wwwroot\\robots.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:wwwroot\\robots.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\wwwroot\\sitemap.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:wwwroot\\sitemap.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\views\\home\\doctors.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:views\\home\\doctors.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\wwwroot\\sitemap.xml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:wwwroot\\sitemap.xml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\views\\bookings\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:views\\bookings\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\views\\home\\departments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:views\\home\\departments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\areas\\identity\\pages\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:areas\\identity\\pages\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\wwwroot\\doc\\assets\\fonts\\_flaticon.scss||{181FE41B-5A5D-479F-9F8F-BF665F4EBC2A}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:wwwroot\\doc\\assets\\fonts\\_flaticon.scss||{181FE41B-5A5D-479F-9F8F-BF665F4EBC2A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\wwwroot\\doc\\assets\\fonts\\flaticon.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:wwwroot\\doc\\assets\\fonts\\flaticon.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\wwwroot\\doc\\assets\\css\\flaticon.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:wwwroot\\doc\\assets\\css\\flaticon.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\views\\bookings\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:views\\bookings\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\views\\bookings\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:views\\bookings\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\views\\bookings\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:views\\bookings\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\views\\bookings\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:views\\bookings\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\areas\\identity\\pages\\account\\confirmemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:areas\\identity\\pages\\account\\confirmemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\data\\migrations\\20241107120101_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:data\\migrations\\20241107120101_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\wwwroot\\doc\\assets\\scss\\_contact_form.scss||{181FE41B-5A5D-479F-9F8F-BF665F4EBC2A}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:wwwroot\\doc\\assets\\scss\\_contact_form.scss||{181FE41B-5A5D-479F-9F8F-BF665F4EBC2A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\wwwroot\\doc\\assets\\scss\\style.scss||{181FE41B-5A5D-479F-9F8F-BF665F4EBC2A}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:wwwroot\\doc\\assets\\scss\\style.scss||{181FE41B-5A5D-479F-9F8F-BF665F4EBC2A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\wwwroot\\doc\\assets\\scss\\_h1-hero.scss||{181FE41B-5A5D-479F-9F8F-BF665F4EBC2A}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:wwwroot\\doc\\assets\\scss\\_h1-hero.scss||{181FE41B-5A5D-479F-9F8F-BF665F4EBC2A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\wwwroot\\doc\\assets\\css\\style.map||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:wwwroot\\doc\\assets\\css\\style.map||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|c:\\users\\svmhl\\downloads\\ikhaya lempilo 1\\ikhaya lempilo\\ikhaya lempilo\\wwwroot\\doc\\assets\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{602045B6-BA87-484A-A095-DAFE2AC035BA}|Ikhaya Lempilo.csproj|solutionrelative:wwwroot\\doc\\assets\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "sitemap.xml",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\wwwroot\\sitemap.xml",
+              "RelativeDocumentMoniker": "wwwroot\\sitemap.xml",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\wwwroot\\sitemap.xml",
+              "RelativeToolTip": "wwwroot\\sitemap.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-05-07T08:52:16.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "robots.txt",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\wwwroot\\robots.txt",
+              "RelativeDocumentMoniker": "wwwroot\\robots.txt",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\wwwroot\\robots.txt",
+              "RelativeToolTip": "wwwroot\\robots.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-05-07T08:48:56.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "sitemap.xml",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\wwwroot\\sitemap.xml",
+              "RelativeDocumentMoniker": "wwwroot\\sitemap.xml",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\wwwroot\\sitemap.xml",
+              "RelativeToolTip": "wwwroot\\sitemap.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-05-07T08:37:24.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T08:31:40.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-06T09:56:41.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-23T17:33:03.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Doctors.cshtml",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Views\\Home\\Doctors.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Doctors.cshtml",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Views\\Home\\Doctors.cshtml",
+              "RelativeToolTip": "Views\\Home\\Doctors.cshtml",
+              "ViewState": "AgIAAKoAAAAAAAAAAAAiwNAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-06T10:29:59.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ForgotPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-07T19:48:47.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Views\\Bookings\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Bookings\\Create.cshtml",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Views\\Bookings\\Create.cshtml",
+              "RelativeToolTip": "Views\\Bookings\\Create.cshtml",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-07T13:33:04.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-06T10:21:37.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Departments.cshtml",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Views\\Home\\Departments.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Departments.cshtml",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Views\\Home\\Departments.cshtml",
+              "RelativeToolTip": "Views\\Home\\Departments.cshtml",
+              "ViewState": "AgIAALAAAAAAAAAAAAAowEAAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-06T10:51:14.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Views\\Bookings\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Bookings\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Views\\Bookings\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Bookings\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-07T20:50:39.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Views\\Bookings\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Bookings\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Views\\Bookings\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Bookings\\Edit.cshtml",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAowGIAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-07T20:39:43.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "flaticon.css",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\wwwroot\\doc\\assets\\fonts\\flaticon.css",
+              "RelativeDocumentMoniker": "wwwroot\\doc\\assets\\fonts\\flaticon.css",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\wwwroot\\doc\\assets\\fonts\\flaticon.css",
+              "RelativeToolTip": "wwwroot\\doc\\assets\\fonts\\flaticon.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-11-08T10:06:31.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_flaticon.scss",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\wwwroot\\doc\\assets\\fonts\\_flaticon.scss",
+              "RelativeDocumentMoniker": "wwwroot\\doc\\assets\\fonts\\_flaticon.scss",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\wwwroot\\doc\\assets\\fonts\\_flaticon.scss",
+              "RelativeToolTip": "wwwroot\\doc\\assets\\fonts\\_flaticon.scss",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002663|",
+              "WhenOpened": "2024-11-08T10:07:02.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "flaticon.css",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\wwwroot\\doc\\assets\\css\\flaticon.css",
+              "RelativeDocumentMoniker": "wwwroot\\doc\\assets\\css\\flaticon.css",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\wwwroot\\doc\\assets\\css\\flaticon.css",
+              "RelativeToolTip": "wwwroot\\doc\\assets\\css\\flaticon.css",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAmwBQAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-11-06T11:13:06.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Contact.cshtml",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "Views\\Home\\Contact.cshtml",
+              "ViewState": "AgIAABcAAAAAAAAAAAAmwCYAAABSAQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-06T12:41:02.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Views\\Bookings\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Bookings\\Details.cshtml",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Views\\Bookings\\Details.cshtml",
+              "RelativeToolTip": "Views\\Bookings\\Details.cshtml",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAowGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-07T15:53:23.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Views\\Bookings\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Bookings\\Index.cshtml",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Views\\Bookings\\Index.cshtml",
+              "RelativeToolTip": "Views\\Bookings\\Index.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAAGUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-07T15:54:07.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAADIAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-07T19:37:04.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\About.cshtml",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "Views\\Home\\About.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAADwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-06T10:19:48.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-07T19:48:54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ConfirmEmail.cshtml",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAmwCUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-07T19:48:29.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "20241107120101_InitialMigration.cs",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Data\\Migrations\\20241107120101_InitialMigration.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\20241107120101_InitialMigration.cs",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Data\\Migrations\\20241107120101_InitialMigration.cs",
+              "RelativeToolTip": "Data\\Migrations\\20241107120101_InitialMigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-07T12:01:08.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-07T11:29:22.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "Models\\Booking.cs",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Models\\Booking.cs",
+              "RelativeToolTip": "Models\\Booking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-07T11:08:26.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2024-11-07T12:10:03.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAABcAAAAAAAAAAAAiwD0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-06T10:19:24.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "style.map",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\wwwroot\\doc\\assets\\css\\style.map",
+              "RelativeDocumentMoniker": "wwwroot\\doc\\assets\\css\\style.map",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\wwwroot\\doc\\assets\\css\\style.map",
+              "RelativeToolTip": "wwwroot\\doc\\assets\\css\\style.map",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAwCAAAAD7AgAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2024-11-06T22:55:44.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "_h1-hero.scss",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\wwwroot\\doc\\assets\\scss\\_h1-hero.scss",
+              "RelativeDocumentMoniker": "wwwroot\\doc\\assets\\scss\\_h1-hero.scss",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\wwwroot\\doc\\assets\\scss\\_h1-hero.scss",
+              "RelativeToolTip": "wwwroot\\doc\\assets\\scss\\_h1-hero.scss",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAwB8AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002663|",
+              "WhenOpened": "2024-11-06T22:56:24.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-06T09:54:39.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-07T10:54:48.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "_contact_form.scss",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\wwwroot\\doc\\assets\\scss\\_contact_form.scss",
+              "RelativeDocumentMoniker": "wwwroot\\doc\\assets\\scss\\_contact_form.scss",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\wwwroot\\doc\\assets\\scss\\_contact_form.scss",
+              "RelativeToolTip": "wwwroot\\doc\\assets\\scss\\_contact_form.scss",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002663|",
+              "WhenOpened": "2024-11-07T10:40:00.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "style.css",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\wwwroot\\doc\\assets\\css\\style.css",
+              "RelativeDocumentMoniker": "wwwroot\\doc\\assets\\css\\style.css",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\wwwroot\\doc\\assets\\css\\style.css",
+              "RelativeToolTip": "wwwroot\\doc\\assets\\css\\style.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAADIcgAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-11-06T22:55:12.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "style.scss",
+              "DocumentMoniker": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\wwwroot\\doc\\assets\\scss\\style.scss",
+              "RelativeDocumentMoniker": "wwwroot\\doc\\assets\\scss\\style.scss",
+              "ToolTip": "C:\\Users\\svmhl\\Downloads\\Ikhaya Lempilo 1\\Ikhaya Lempilo\\Ikhaya Lempilo\\wwwroot\\doc\\assets\\scss\\style.scss",
+              "RelativeToolTip": "wwwroot\\doc\\assets\\scss\\style.scss",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAACoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002663|",
+              "WhenOpened": "2024-11-07T10:40:23.593Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
